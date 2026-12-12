@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "sha256": "9ec3f47fea90717c19e1a24fad515cbaa46609fc22dce7f6108f927d55b8db4d",
-  "size": 10414706,
+  "version": "2.0.0",
+  "sha256": "9d00f0ecf5421e35bc853818d7f896278f469f843f4bc2f5d51e37e1fcb54407",
+  "size": 10521885,
   "file": "app.asar",
   "notes": "",
-  "date": "2026-12-08"
+  "date": "2026-12-12"
 }
